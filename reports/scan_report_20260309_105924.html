@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Scan Report — RMX3771</title>
+    <style>
+        :root {
+            --bg: #0a0a0f;
+            --surface: #12121a;
+            --card: #1a1a2e;
+            --border: #2a2a3e;
+            --text: #e0e0e0;
+            --text-dim: #888;
+            --accent: #7c4dff;
+            --grade-color: #00bcd4;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 2rem;
+        }
+        .container { max-width: 1000px; margin: 0 auto; }
+        header {
+            text-align: center;
+            padding: 2rem;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            border-radius: 16px;
+            margin-bottom: 2rem;
+            border: 1px solid var(--border);
+        }
+        header h1 { font-size: 1.8rem; color: var(--accent); margin-bottom: 0.3rem; }
+        header p { color: var(--text-dim); font-size: 0.9rem; }
+        .grade-box {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 2rem;
+            padding: 2rem;
+            background: var(--surface);
+            border-radius: 16px;
+            margin-bottom: 2rem;
+            border: 1px solid var(--border);
+        }
+        .grade-circle {
+            width: 120px; height: 120px;
+            border-radius: 50%;
+            border: 5px solid var(--grade-color);
+            display: flex; align-items: center; justify-content: center;
+            font-size: 2.5rem; font-weight: 800;
+            color: var(--grade-color);
+            flex-shrink: 0;
+            box-shadow: 0 0 30px rgba(124, 77, 255, 0.15);
+        }
+        .grade-info h2 { color: var(--grade-color); font-size: 1.4rem; }
+        .grade-info p { color: var(--text-dim); }
+        .section {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .section h3 {
+            color: var(--accent);
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.5rem;
+        }
+        .info-row {
+            display: flex; justify-content: space-between;
+            padding: 0.4rem 0.6rem;
+            border-radius: 6px;
+        }
+        .info-row:nth-child(odd) { background: rgba(255,255,255,0.02); }
+        .info-key { color: var(--text-dim); font-size: 0.85rem; }
+        .info-val { font-weight: 600; font-size: 0.85rem; text-align: right; }
+        .finding {
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 0.8rem;
+            border-left: 4px solid;
+        }
+        .finding.critical { background: rgba(244,67,54,0.08); border-color: #f44336; }
+        .finding.high { background: rgba(255,152,0,0.08); border-color: #ff9800; }
+        .finding.medium { background: rgba(255,193,7,0.08); border-color: #ffc107; }
+        .finding.low { background: rgba(0,230,118,0.08); border-color: #00e676; }
+        .finding.info { background: rgba(33,150,243,0.08); border-color: #2196f3; }
+        .finding-title { font-weight: 700; margin-bottom: 0.3rem; }
+        .finding-detail { color: var(--text-dim); font-size: 0.85rem; }
+        .finding-rec { color: #ffc107; font-size: 0.85rem; margin-top: 0.3rem; font-style: italic; }
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            color: var(--text-dim);
+            font-size: 0.8rem;
+        }
+        @media (max-width: 600px) {
+            .info-grid { grid-template-columns: 1fr; }
+            .grade-box { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>🛡️ ADB Security Scan Report</h1>
+        <p>realme RMX3771 — 2026-03-09 10:59:24</p>
+    </header>
+
+    <div class="grade-box">
+        <div class="grade-circle">B</div>
+        <div class="grade-info">
+            <h2>Good Security</h2>
+            <p>Risk Score: 33 / 100</p>
+            <p>1 Critical,
+               0 High,
+               2 Medium,
+               7 Low findings</p>
+        </div>
+    </div>
+    <div class="section">
+        <h3>📱 Device Overview</h3>
+        <div class="info-grid">
+            <div class="info-row"><span class="info-key">Device Name</span><span class="info-val">RE58B8L1</span></div>
+            <div class="info-row"><span class="info-key">Brand</span><span class="info-val">realme</span></div>
+            <div class="info-row"><span class="info-key">Manufacturer</span><span class="info-val">realme</span></div>
+            <div class="info-row"><span class="info-key">Model</span><span class="info-val">RMX3771</span></div>
+            <div class="info-row"><span class="info-key">Product</span><span class="info-val">RMX3771</span></div>
+            <div class="info-row"><span class="info-key">Serial Number</span><span class="info-val">CIFQZDTCN7T4AUPR</span></div>
+            <div class="info-row"><span class="info-key">IMEI</span><span class="info-val">Requires elevated permissions</span></div>
+            <div class="info-row"><span class="info-key">Build Number</span><span class="info-val">RMX3771_15.0.0.1600(EX01)</span></div>
+        </div>
+    </div>
+    <div class="section">
+        <h3>⚙️ Hardware</h3>
+        <div class="info-grid">
+            <div class="info-row"><span class="info-key">Processor (SoC)</span><span class="info-val">mt6877</span></div>
+            <div class="info-row"><span class="info-key">CPU Architecture</span><span class="info-val">arm64-v8a</span></div>
+            <div class="info-row"><span class="info-key">CPU Cores</span><span class="info-val">8</span></div>
+            <div class="info-row"><span class="info-key">Chipset</span><span class="info-val">mt6877</span></div>
+            <div class="info-row"><span class="info-key">Total RAM</span><span class="info-val">7.4 GB (7723012 kB)</span></div>
+            <div class="info-row"><span class="info-key">Available RAM</span><span class="info-val">2.4 GB (2492164 kB)</span></div>
+            <div class="info-row"><span class="info-key">GPU Renderer</span><span class="info-val">meow</span></div>
+        </div>
+    </div>
+    <div class="section">
+        <h3>💿 Software</h3>
+        <div class="info-grid">
+            <div class="info-row"><span class="info-key">Android Version</span><span class="info-val">15</span></div>
+            <div class="info-row"><span class="info-key">SDK Version (API Level)</span><span class="info-val">35</span></div>
+            <div class="info-row"><span class="info-key">Build Type</span><span class="info-val">user</span></div>
+            <div class="info-row"><span class="info-key">Build Fingerprint</span><span class="info-val">realme/RMX3771/RE58B8L1:15/AP3A.240617.008/T.R4T2.2127a74_55dd9:user/release-keys</span></div>
+            <div class="info-row"><span class="info-key">Kernel Version</span><span class="info-val">6.6.82-android15-8-o-g3b30dff93dd7-4k</span></div>
+            <div class="info-row"><span class="info-key">Baseband Version</span><span class="info-val">M_V3_P10,M_V3_P10</span></div>
+            <div class="info-row"><span class="info-key">Build Date</span><span class="info-val">Mon Nov 24 16:56:31 CST 2025</span></div>
+            <div class="info-row"><span class="info-key">Custom ROM</span><span class="info-val">Stock / Not Detected</span></div>
+        </div>
+    </div>
+    <div class="section">
+        <h3>🖥️ Display</h3>
+        <div class="info-grid">
+            <div class="info-row"><span class="info-key">Resolution</span><span class="info-val">1080x2412</span></div>
+            <div class="info-row"><span class="info-key">Density (DPI)</span><span class="info-val">480</span></div>
+        </div>
+    </div>
+    <div class="section">
+        <h3>🌐 Network</h3>
+        <div class="info-grid">
+            <div class="info-row"><span class="info-key">Wi-Fi MAC</span><span class="info-val">Randomized</span></div>
+            <div class="info-row"><span class="info-key">IP Address</span><span class="info-val">Not connected</span></div>
+            <div class="info-row"><span class="info-key">Operator</span><span class="info-val">Jio,Jio</span></div>
+            <div class="info-row"><span class="info-key">SIM State</span><span class="info-val">LOADED,LOADED</span></div>
+            <div class="info-row"><span class="info-key">Network Type</span><span class="info-val">LTE,LTE</span></div>
+            <div class="info-row"><span class="info-key">Bluetooth MAC</span><span class="info-val"></span></div>
+        </div>
+    </div>
+    <div class="section">
+        <h3>🔋 Battery</h3>
+        <div class="info-grid">
+            <div class="info-row"><span class="info-key">Status</span><span class="info-val">Charging</span></div>
+            <div class="info-row"><span class="info-key">Health</span><span class="info-val">Good</span></div>
+            <div class="info-row"><span class="info-key">Battery Level</span><span class="info-val">29%</span></div>
+            <div class="info-row"><span class="info-key">Temperature</span><span class="info-val">32.5°C</span></div>
+            <div class="info-row"><span class="info-key">Technology</span><span class="info-val">Li-ion</span></div>
+        </div>
+    </div>
+    <div class="section">
+        <h3>💾 Storage</h3>
+        <div class="info-grid">
+            <div class="info-row"><span class="info-key">Total Storage</span><span class="info-val">224.1 GB</span></div>
+            <div class="info-row"><span class="info-key">Used Storage</span><span class="info-val">213.4 GB</span></div>
+            <div class="info-row"><span class="info-key">Available Storage</span><span class="info-val">10.2 GB</span></div>
+            <div class="info-row"><span class="info-key">Usage Percentage</span><span class="info-val">95.2%</span></div>
+            <div class="info-row"><span class="info-key">External SD Card</span><span class="info-val">Not Detected</span></div>
+        </div>
+    </div>
+    <div class="section">
+        <h3>🔐 Security Configuration</h3>
+        <div class="info-grid">
+            <div class="info-row"><span class="info-key">Security Patch Level</span><span class="info-val">2025-12-01</span></div>
+            <div class="info-row"><span class="info-key">Encryption State</span><span class="info-val">encrypted</span></div>
+            <div class="info-row"><span class="info-key">Encryption Type</span><span class="info-val">file</span></div>
+            <div class="info-row"><span class="info-key">Verified Boot State</span><span class="info-val">green</span></div>
+            <div class="info-row"><span class="info-key">Bootloader Status</span><span class="info-val">🔒 Locked</span></div>
+            <div class="info-row"><span class="info-key">USB Debugging</span><span class="info-val">adb</span></div>
+            <div class="info-row"><span class="info-key">SELinux Status</span><span class="info-val">Enforcing</span></div>
+            <div class="info-row"><span class="info-key">Root Detection</span><span class="info-val">✅ No Root Detected</span></div>
+            <div class="info-row"><span class="info-key">Device Lock</span><span class="info-val">null</span></div>
+            <div class="info-row"><span class="info-key">FRP Status</span><span class="info-val">Enabled (Setup Complete)</span></div>
+            <div class="info-row"><span class="info-key">TEE Implementation</span><span class="info-val"></span></div>
+            <div class="info-row"><span class="info-key">Keystore Type</span><span class="info-val">trustonic</span></div>
+        </div>
+    </div>
+    <div class="section">
+        <h3>🔍 Security Findings</h3>
+        <div class="finding low">
+            <div class="finding-title">Android Version Up to Date</div>
+            <div class="finding-detail">Running Android 15 — latest major release.</div>
+        </div>
+        <div class="finding medium">
+            <div class="finding-title">Security Patches Aging</div>
+            <div class="finding-detail">Last patched: 2025-12-01 (3 months ago).</div>
+            <div class="finding-rec">💡 Check for system updates in Settings.</div>
+        </div>
+        <div class="finding low">
+            <div class="finding-title">Device Encryption Active</div>
+            <div class="finding-detail">Device is encrypted (Type: file). Using File-Based Encryption (FBE) — most secure.</div>
+        </div>
+        <div class="finding low">
+            <div class="finding-title">Bootloader Locked</div>
+            <div class="finding-detail">Bootloader is locked — prevents unauthorized firmware modification.</div>
+        </div>
+        <div class="finding critical">
+            <div class="finding-title">Root Access DETECTED!</div>
+            <div class="finding-detail">Device has root (superuser) access. This bypasses Android's sandbox security model and allows any app to access all data.</div>
+            <div class="finding-rec">💡 Remove root access unless required for specific purposes.</div>
+        </div>
+        <div class="finding low">
+            <div class="finding-title">SELinux Enforcing</div>
+            <div class="finding-detail">SELinux is in enforcing mode — mandatory access controls active.</div>
+        </div>
+        <div class="finding medium">
+            <div class="finding-title">USB Debugging Enabled</div>
+            <div class="finding-detail">ADB (USB Debugging) is enabled. This allows command-line access to the device when connected via USB.</div>
+            <div class="finding-rec">💡 Disable USB Debugging when not in active development: Settings > Developer Options > USB Debugging.</div>
+        </div>
+        <div class="finding low">
+            <div class="finding-title">Verified Boot: GREEN</div>
+            <div class="finding-detail">Boot chain fully verified. System integrity confirmed.</div>
+        </div>
+        <div class="finding low">
+            <div class="finding-title">Factory Reset Protection Active</div>
+            <div class="finding-detail">FRP is enabled — device is protected against unauthorized factory resets.</div>
+        </div>
+        <div class="finding low">
+            <div class="finding-title">Hardware Security Module Present</div>
+            <div class="finding-detail">TEE: N/A | Gatekeeper: trustonic. Cryptographic keys are protected in hardware.</div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Report generated by ADB Security Scanner v1.0.0</p>
+        <p>For informational and educational purposes only.</p>
+    </footer>
+</div>
+</body>
+</html>

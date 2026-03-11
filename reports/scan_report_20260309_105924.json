@@ -1,0 +1,160 @@
+{
+  "metadata": {
+    "tool": "ADB Security Scanner",
+    "version": "1.0.0",
+    "timestamp": "2026-03-09 10:59:24"
+  },
+  "device": {
+    "basic_info": {
+      "Device Name": "RE58B8L1",
+      "Brand": "realme",
+      "Manufacturer": "realme",
+      "Model": "RMX3771",
+      "Product": "RMX3771",
+      "Serial Number": "CIFQZDTCN7T4AUPR",
+      "IMEI": "Requires elevated permissions",
+      "Build Number": "RMX3771_15.0.0.1600(EX01)"
+    },
+    "hardware_info": {
+      "Processor (SoC)": "mt6877",
+      "CPU Architecture": "arm64-v8a",
+      "CPU Cores": "8",
+      "Chipset": "mt6877",
+      "Total RAM": "7.4 GB (7723012 kB)",
+      "Available RAM": "2.4 GB (2492164 kB)",
+      "GPU Renderer": "meow"
+    },
+    "software_info": {
+      "Android Version": "15",
+      "SDK Version (API Level)": "35",
+      "Build Type": "user",
+      "Build Fingerprint": "realme/RMX3771/RE58B8L1:15/AP3A.240617.008/T.R4T2.2127a74_55dd9:user/release-keys",
+      "Kernel Version": "6.6.82-android15-8-o-g3b30dff93dd7-4k",
+      "Baseband Version": "M_V3_P10,M_V3_P10",
+      "Build Date": "Mon Nov 24 16:56:31 CST 2025",
+      "Custom ROM": "Stock / Not Detected"
+    },
+    "display_info": {
+      "Resolution": "1080x2412",
+      "Density (DPI)": "480"
+    },
+    "network_info": {
+      "Wi-Fi MAC": "Randomized",
+      "IP Address": "Not connected",
+      "Operator": "Jio,Jio",
+      "SIM State": "LOADED,LOADED",
+      "Network Type": "LTE,LTE",
+      "Bluetooth MAC": ""
+    },
+    "battery_info": {
+      "Status": "Charging",
+      "Health": "Good",
+      "Battery Level": "29%",
+      "Temperature": "32.5°C",
+      "Technology": "Li-ion"
+    },
+    "storage_info": {
+      "Total Storage": "224.1 GB",
+      "Used Storage": "213.4 GB",
+      "Available Storage": "10.2 GB",
+      "Usage Percentage": "95.2%",
+      "External SD Card": "Not Detected"
+    },
+    "security_info": {
+      "Security Patch Level": "2025-12-01",
+      "Encryption State": "encrypted",
+      "Encryption Type": "file",
+      "Verified Boot State": "green",
+      "Bootloader Status": "🔒 Locked",
+      "USB Debugging": "adb",
+      "SELinux Status": "Enforcing",
+      "Root Detection": "✅ No Root Detected",
+      "Device Lock": "null",
+      "FRP Status": "Enabled (Setup Complete)",
+      "TEE Implementation": "",
+      "Keystore Type": "trustonic"
+    }
+  },
+  "analysis": {
+    "grade": {
+      "letter": "B",
+      "label": "Good Security",
+      "color": "cyan"
+    },
+    "risk_score": 33,
+    "max_score": 100,
+    "findings": [
+      {
+        "category": "OS Version",
+        "risk": "🟢 LOW",
+        "title": "Android Version Up to Date",
+        "detail": "Running Android 15 — latest major release.",
+        "recommendation": ""
+      },
+      {
+        "category": "Patch Level",
+        "risk": "🟡 MEDIUM",
+        "title": "Security Patches Aging",
+        "detail": "Last patched: 2025-12-01 (3 months ago).",
+        "recommendation": "Check for system updates in Settings."
+      },
+      {
+        "category": "Encryption",
+        "risk": "🟢 LOW",
+        "title": "Device Encryption Active",
+        "detail": "Device is encrypted (Type: file). Using File-Based Encryption (FBE) — most secure.",
+        "recommendation": ""
+      },
+      {
+        "category": "Bootloader",
+        "risk": "🟢 LOW",
+        "title": "Bootloader Locked",
+        "detail": "Bootloader is locked — prevents unauthorized firmware modification.",
+        "recommendation": ""
+      },
+      {
+        "category": "Root Access",
+        "risk": "🔴 CRITICAL",
+        "title": "Root Access DETECTED!",
+        "detail": "Device has root (superuser) access. This bypasses Android's sandbox security model and allows any app to access all data.",
+        "recommendation": "Remove root access unless required for specific purposes."
+      },
+      {
+        "category": "SELinux",
+        "risk": "🟢 LOW",
+        "title": "SELinux Enforcing",
+        "detail": "SELinux is in enforcing mode — mandatory access controls active.",
+        "recommendation": ""
+      },
+      {
+        "category": "USB Debugging",
+        "risk": "🟡 MEDIUM",
+        "title": "USB Debugging Enabled",
+        "detail": "ADB (USB Debugging) is enabled. This allows command-line access to the device when connected via USB.",
+        "recommendation": "Disable USB Debugging when not in active development: Settings > Developer Options > USB Debugging."
+      },
+      {
+        "category": "Verified Boot",
+        "risk": "🟢 LOW",
+        "title": "Verified Boot: GREEN",
+        "detail": "Boot chain fully verified. System integrity confirmed.",
+        "recommendation": ""
+      },
+      {
+        "category": "FRP",
+        "risk": "🟢 LOW",
+        "title": "Factory Reset Protection Active",
+        "detail": "FRP is enabled — device is protected against unauthorized factory resets.",
+        "recommendation": ""
+      },
+      {
+        "category": "TEE/Keystore",
+        "risk": "🟢 LOW",
+        "title": "Hardware Security Module Present",
+        "detail": "TEE: N/A | Gatekeeper: trustonic. Cryptographic keys are protected in hardware.",
+        "recommendation": ""
+      }
+    ],
+    "summary": "Security Grade: B — Good Security\nRisk Score: 33/100\nFindings: 1 Critical, 0 High, 2 Medium, 7 Low"
+  }
+}

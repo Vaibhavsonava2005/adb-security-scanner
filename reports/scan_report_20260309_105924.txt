@@ -1,0 +1,134 @@
+================================================================================
+          ADB DEVICE SECURITY SCAN REPORT
+          Generated: 2026-03-09 10:59:24
+================================================================================
+
+┌─────────────────────────────────────────────────────────┐
+│                    DEVICE OVERVIEW                      │
+└─────────────────────────────────────────────────────────┘
+  Device Name................... RE58B8L1
+  Brand......................... realme
+  Manufacturer.................. realme
+  Model......................... RMX3771
+  Product....................... RMX3771
+  Serial Number................. CIFQZDTCN7T4AUPR
+  IMEI.......................... Requires elevated permissions
+  Build Number.................. RMX3771_15.0.0.1600(EX01)
+
+┌─────────────────────────────────────────────────────────┐
+│  HARDWARE SPECIFICATIONS                                │
+└─────────────────────────────────────────────────────────┘
+  Processor (SoC)............... mt6877
+  CPU Architecture.............. arm64-v8a
+  CPU Cores..................... 8
+  Chipset....................... mt6877
+  Total RAM..................... 7.4 GB (7723012 kB)
+  Available RAM................. 2.4 GB (2492164 kB)
+  GPU Renderer.................. meow
+
+┌─────────────────────────────────────────────────────────┐
+│  SOFTWARE INFORMATION                                   │
+└─────────────────────────────────────────────────────────┘
+  Android Version............... 15
+  SDK Version (API Level)....... 35
+  Build Type.................... user
+  Build Fingerprint............. realme/RMX3771/RE58B8L1:15/AP3A.240617.008/T.R4T2.2127a74_55dd9:user/release-keys
+  Kernel Version................ 6.6.82-android15-8-o-g3b30dff93dd7-4k
+  Baseband Version.............. M_V3_P10,M_V3_P10
+  Build Date.................... Mon Nov 24 16:56:31 CST 2025
+  Custom ROM.................... Stock / Not Detected
+
+┌─────────────────────────────────────────────────────────┐
+│  DISPLAY                                                │
+└─────────────────────────────────────────────────────────┘
+  Resolution.................... 1080x2412
+  Density (DPI)................. 480
+
+┌─────────────────────────────────────────────────────────┐
+│  NETWORK CONFIGURATION                                  │
+└─────────────────────────────────────────────────────────┘
+  Wi-Fi MAC..................... Randomized
+  IP Address.................... Not connected
+  Operator...................... Jio,Jio
+  SIM State..................... LOADED,LOADED
+  Network Type.................. LTE,LTE
+  Bluetooth MAC................. 
+
+┌─────────────────────────────────────────────────────────┐
+│  BATTERY STATUS                                         │
+└─────────────────────────────────────────────────────────┘
+  Status........................ Charging
+  Health........................ Good
+  Battery Level................. 29%
+  Temperature................... 32.5°C
+  Technology.................... Li-ion
+
+┌─────────────────────────────────────────────────────────┐
+│  STORAGE                                                │
+└─────────────────────────────────────────────────────────┘
+  Total Storage................. 224.1 GB
+  Used Storage.................. 213.4 GB
+  Available Storage............. 10.2 GB
+  Usage Percentage.............. 95.2%
+  External SD Card.............. Not Detected
+
+┌─────────────────────────────────────────────────────────┐
+│  SECURITY CONFIGURATION                                 │
+└─────────────────────────────────────────────────────────┘
+  Security Patch Level.......... 2025-12-01
+  Encryption State.............. encrypted
+  Encryption Type............... file
+  Verified Boot State........... green
+  Bootloader Status............. 🔒 Locked
+  USB Debugging................. adb
+  SELinux Status................ Enforcing
+  Root Detection................ ✅ No Root Detected
+  Device Lock................... null
+  FRP Status.................... Enabled (Setup Complete)
+  TEE Implementation............ 
+  Keystore Type................. trustonic
+
+================================================================================
+                   SECURITY ANALYSIS RESULTS
+================================================================================
+
+  OVERALL GRADE: B — Good Security
+  RISK SCORE: 33/100
+
+  [🟢 LOW] Android Version Up to Date
+    Detail: Running Android 15 — latest major release.
+
+  [🟡 MEDIUM] Security Patches Aging
+    Detail: Last patched: 2025-12-01 (3 months ago).
+    Fix: Check for system updates in Settings.
+
+  [🟢 LOW] Device Encryption Active
+    Detail: Device is encrypted (Type: file). Using File-Based Encryption (FBE) — most secure.
+
+  [🟢 LOW] Bootloader Locked
+    Detail: Bootloader is locked — prevents unauthorized firmware modification.
+
+  [🔴 CRITICAL] Root Access DETECTED!
+    Detail: Device has root (superuser) access. This bypasses Android's sandbox security model and allows any app to access all data.
+    Fix: Remove root access unless required for specific purposes.
+
+  [🟢 LOW] SELinux Enforcing
+    Detail: SELinux is in enforcing mode — mandatory access controls active.
+
+  [🟡 MEDIUM] USB Debugging Enabled
+    Detail: ADB (USB Debugging) is enabled. This allows command-line access to the device when connected via USB.
+    Fix: Disable USB Debugging when not in active development: Settings > Developer Options > USB Debugging.
+
+  [🟢 LOW] Verified Boot: GREEN
+    Detail: Boot chain fully verified. System integrity confirmed.
+
+  [🟢 LOW] Factory Reset Protection Active
+    Detail: FRP is enabled — device is protected against unauthorized factory resets.
+
+  [🟢 LOW] Hardware Security Module Present
+    Detail: TEE: N/A | Gatekeeper: trustonic. Cryptographic keys are protected in hardware.
+
+================================================================================
+  Report generated by ADB Security Scanner v1.0.0
+  This report is for informational and educational purposes only.
+================================================================================
